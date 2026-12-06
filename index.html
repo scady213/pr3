@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ПЗ 3 — Робота з модулями та JSON</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 720px; margin: 30px auto; padding: 0 16px; }
+    .controls { display: flex; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
+    select, button { padding: 8px 12px; font-size: 14px; }
+    #status { margin: 10px 0; font-weight: bold; color: #2c3e50; }
+    #status.error { color: #c0392b; }
+    ul { list-style-type: none; padding: 0; }
+    li { padding: 10px 14px; border: 1px solid #dcdde1; border-radius: 6px; margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <h2>Список користувачів (JSONPlaceholder API)</h2>
+  <div class="controls">
+    <label>
+      Місто:
+      <select id="cityFilter">
+        <option value="Gwenborough" selected>Gwenborough</option>
+        <option value="">Усі міста</option>
+        <option value="Wisokyburgh">Wisokyburgh</option>
+        <option value="McKenziehaven">McKenziehaven</option>
+        <option value="South Elvis">South Elvis</option>
+      </select>
+    </label>
+    <label>
+      Сортування за ім'ям:
+      <select id="sortOrder">
+        <option value="asc" selected>А → Я (за зростанням)</option>
+        <option value="desc">Я → А (за спаданням)</option>
+      </select>
+    </label>
+    <button id="reloadBtn">Оновити дані</button>
+  </div>
+  <p id="status">Завантаження даних...</p>
+  <ul id="usersList"></ul>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
